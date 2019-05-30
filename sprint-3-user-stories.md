@@ -1,12 +1,11 @@
 
 
-User stories
+**User stories**
 
 -As a student, I want to be able to see the status of my Moodle submission after I submit it to the marker because I want to see the progress of the marking process -State diagram
 
     Class diagram
     Deployment diagram
-    Activity diagram
     Component diagram
     Use case diagram
 
