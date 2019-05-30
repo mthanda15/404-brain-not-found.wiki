@@ -63,7 +63,7 @@ times we need to see him thereafter.
 architecture.
 
 
-**Sprint 4:**
+**Sprint 3:**
 
 1) Sprint planning meeting:
 
