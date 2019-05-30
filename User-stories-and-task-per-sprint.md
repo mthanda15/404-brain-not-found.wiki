@@ -1,5 +1,6 @@
 
 **Sprint 1:**
+
 **1) Sprint planning meeting:**
 
 -Running SQL in memory
