@@ -4,7 +4,6 @@ User stories
 -State diagram
 - UML diagram
 - Deployment diagram
-- Activity diagram
 - Component diagram
 - Use case diagram
 
