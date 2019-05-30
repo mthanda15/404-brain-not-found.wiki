@@ -1,7 +1,6 @@
 
-Sprint 2
 
-User Story
+**User Story**
 
 1. As a lecture, I must be able to upload documents that I want 
 
